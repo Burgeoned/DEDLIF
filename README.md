@@ -1,5 +1,10 @@
 # How Many People in the World Can Deadlift 315 / 405 / 495 / 585?
 
+> **Superseded (July 2026):** the final harmonized model for all three lifts lives in
+> [`../sbd_final`](../sbd_final). Deadlift numbers there match this model within rounding, and
+> the final version adds the 95% confidence intervals this notebook computed but never printed.
+> This README documents the model as originally published.
+
 A data-driven estimate of how rare deadlift milestones actually are — across all 8.2 billion people on Earth. Companion model to [squat_model](../squat_model) — same methodology, same OpenPowerlifting data, applied to the deadlift.
 
 The squat needs a rack. The bench needs a bench. The deadlift needs a barbell and a floor — it's the most universally accessible heavy lift, and "pick a heavy object off the ground" shows up constantly outside a gym: manual labor, military loading, farming, strongman training. A naive "gym-goers only" model undercounts who can actually pull heavy. This project tries to count everyone who plausibly could, without double-counting anyone, and reports the result with honest uncertainty rather than a single made-up number.
